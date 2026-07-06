@@ -1,0 +1,3 @@
+/Users/jimmyjackson/Test/ShaderTest/build/CMakeFiles/FractalViewer.dir
+/Users/jimmyjackson/Test/ShaderTest/build/CMakeFiles/edit_cache.dir
+/Users/jimmyjackson/Test/ShaderTest/build/CMakeFiles/rebuild_cache.dir
